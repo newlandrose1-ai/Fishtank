@@ -1,0 +1,6 @@
+{
+  "name": "Garage Aquarium Wall",
+  "description": "Portable mini-game widget featuring a multi-sized wall of interactive glass fish tanks with real-time water physics and garage lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
